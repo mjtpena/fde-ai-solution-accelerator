@@ -7,7 +7,7 @@ name = "fde-retrieval-core"
 version = "0.1.0"
 requires-python = "==3.12.*"
 dependencies = [
-    "pypdf>=5.0,<7",
+    "pypdf>=5.0,<8",
     "pydantic>=2.10,<3",
     "fde-security-core",
 ]
